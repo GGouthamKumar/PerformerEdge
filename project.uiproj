@@ -1,0 +1,6 @@
+{
+  "Name": "PerformerEdge",
+  "ProjectType": "Process",
+  "Description": "PerformerEdge",
+  "MainFile": "Main.xaml"
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="4iamLwCrgU-KJRV7S5kEEw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="bing.com" CVScreenId="97d67754-b3af-49f1-98c5-9a8c822aeef5" CvElementArea="457, 219, 1005, 58" CvType="InputBox" DesignTimeRectangle="521, 221, 834, 56" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='New tab' role='document' /&gt;&lt;ctrl name='Enter your search term' role='editable text' /&gt;" Guid="3df6fc13-ba1f-4488-8b58-40daa4effb04" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='New tab and 1 more page - Personal 5 - Microsoft​ Edge' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="97d67754-b3af-49f1-98c5-9a8c822aeef5" CvTextArea="527, 240, 136, 17" CvTextArgument="Search the web" CvType="Text" DesignTimeRectangle="459, 220, 1001, 58" FullSelectorArgument="&lt;ctrl name='New tab' role='document' /&gt;&lt;ctrl idx='27' role='grouping' /&gt;" Guid="c5efe4cc-acfc-4506-b12b-25c25e55c5ab" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="66ddbc252fa4cf3273a4392f4cf460b9.png" xmlns="">0sL87Ollrd0yDGug3aZL0PA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

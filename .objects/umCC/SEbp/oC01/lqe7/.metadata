@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Search",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "lqe7y02gQkG0l4kR8B3nRA",
+  "Reference": "z0a63cIfX0KnWuTqAlWxCA/lqe7y02gQkG0l4kR8B3nRA",
+  "ParentRef": "z0a63cIfX0KnWuTqAlWxCA/oC01Qy90gEmmnRv3TvvmSw",
+  "Created": "2026-01-09T16:58:36.7052445Z",
+  "Updated": "2026-01-09T16:58:36.7052445Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

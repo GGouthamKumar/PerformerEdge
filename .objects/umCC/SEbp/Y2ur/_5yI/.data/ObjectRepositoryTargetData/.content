@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ykqdde7qwUa62nCKbFSpJw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="bing.com" CVScreenId="0174112c-ad53-4b08-9ca9-4366f72fcdee" CvTextArea="372, 22, 22, 22" CvTextArgument="+" CvType="Text" DesignTimeRectangle="364, 9, 40, 52" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Search - Microsoft Bing - Microsoft Edge - Personal' role='pane' /&gt;&lt;ctrl name='Tab bar' role='page tab list' /&gt;&lt;ctrl name='New Tab' role='push button' /&gt;" Guid="8db273b2-f660-4f81-8394-0d9f95e68a01" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='Search - Microsoft Bing - Personal - Microsoft​ Edge' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="9, 59, 1920, 50" FuzzySelectorArgument="&lt;ctrl name='Search - Microsoft Bing - Microsoft Edge - Personal' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='App bar' role='tool bar' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl role='pane' automationid='' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:fulltext='Back&amp;#xD;&amp;#xA;Refresh&amp;#xD;&amp;#xA;Home&amp;#xD;&amp;#xA;https://www.bing.com&amp;#xD;&amp;#xA;Extensions&amp;#xD;&amp;#xA;Favorites&amp;#xD;&amp;#xA;Personal Profile&amp;#xD;&amp;#xA;Settings and more (Alt+F)&amp;#xD;&amp;#xA;Chat' /&gt;" Guid="114f7299-b4e5-4a23-914f-12fefdec4f24" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d2a29648edaf5175fb630e2b62def4c6.png" xmlns="">0MYBXGAGG9kqxrHVJ8CaHOw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

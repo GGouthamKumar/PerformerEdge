@@ -1,0 +1,14 @@
+﻿{
+  "Name": "New Tab",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "_5yIdyhh6UqGZ06XUvpwlw",
+  "Reference": "z0a63cIfX0KnWuTqAlWxCA/_5yIdyhh6UqGZ06XUvpwlw",
+  "ParentRef": "z0a63cIfX0KnWuTqAlWxCA/Y2urJMAiK0aNXktkiLUAuQ",
+  "Created": "2026-01-05T13:33:07.2830733Z",
+  "Updated": "2026-01-05T13:33:07.2830733Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

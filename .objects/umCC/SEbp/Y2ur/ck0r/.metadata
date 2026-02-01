@@ -1,0 +1,14 @@
+﻿{
+  "Name": "grouping",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "ck0rhR3SNEGY_J7zCIiLUw",
+  "Reference": "z0a63cIfX0KnWuTqAlWxCA/ck0rhR3SNEGY_J7zCIiLUw",
+  "ParentRef": "z0a63cIfX0KnWuTqAlWxCA/Y2urJMAiK0aNXktkiLUAuQ",
+  "Created": "2026-01-05T13:33:51.9247337Z",
+  "Updated": "2026-01-05T13:33:51.9247337Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
